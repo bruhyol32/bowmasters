@@ -1,1 +1,3 @@
-[It probably works on mobile?](https://bruhyol32.github.io/bowmasters/)
+Bowmasters HTML Port
+
+[Click me](https://bruhyol32.github.io/bowmasters/)
