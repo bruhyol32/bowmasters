@@ -1,3 +1,3 @@
 Bowmasters HTML Port
 
-[Click me](https://bruhyol32.github.io/bowmasters/)
+[PLAY](https://bruhyol32.github.io/bowmasters/)
